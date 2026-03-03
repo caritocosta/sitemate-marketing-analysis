@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Analysis for Sitemate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Sitemate Brand Colors */
+        :root {
+            --sitemate-blue: #1E56DB;
+            --sitemate-blue-dark: #0F2A7D;
+            --sitemate-blue-light: #E8F0FF;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #1E56DB, #0F2A7D);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #1E56DB, #0F2A7D);
+            z-index: 50;
+            transition: width 0.1s ease;
+        }
+
+        body {
+            background: linear-gradient(135deg, #F5F7FA 0%, #EEF2F8 50%, #F5F7FA 100%);
+        }
+        
+        .sitemate-accent {
+            color: #1E56DB;
+        }
+        
+        .sitemate-bg {
+            background-color: #1E56DB;
+        }
+        
+        .sitemate-border {
+            border-color: #1E56DB;
+        }
+
+        a.url-link {
+            color: #1E56DB;
+            text-decoration: underline;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+
+        a.url-link:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <div id="scroll-progress" class="scroll-progress" style="width: 0%"></div>
+
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/80 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 py-8">
+            <h1 class="text-4xl font-black gradient-text">Marketing Analysis for Sitemate</h1>
+            <p class="text-gray-600 text-sm mt-3 leading-relaxed">This review analyses August 2024 performance across traffic, MQL generation and spend efficiency, alongside an assessment of AI Search Optimisation readiness across key intent pages. The goal: identify structural strengths, risks and scalable growth opportunities.</p>
+        </div>
+
+        <div class="border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex gap-8">
+                    <button id="tab-insights" onclick="switchTab('insights')" class="py-4 px-2 font-semibold text-sm border-b-2 sitemate-border text-blue-700 transition-colors">
+                        📊 Three Key Insights
+                    </button>
+                    <button id="tab-aeo" onclick="switchTab('aeo')" class="py-4 px-2 font-semibold text-sm border-b-2 border-transparent text-gray-600 hover:text-gray-800 transition-colors">
+                        🤖 AEO Review
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <!-- INSIGHTS TAB -->
+        <div id="insights-content" class="space-y-12">
+            <!-- INSIGHT 1 -->
+            <section class="backdrop-blur-sm bg-white border border-gray-200 rounded-2xl p-8 hover:border-gray-300 transition-all shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-4xl">📈</span>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-2">Insight 1: Funnel Efficiency Improved Despite Lower Traffic</h2>
+                        <p class="text-gray-600">Quality and conversion rate gains outpacing volume declines</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div class="space-y-4">
+                        <div class="bg-green-50 border border-green-200 rounded-xl p-6">
+                            <p class="text-sm text-gray-600 mb-2">SESSION-TO-ACCOUNT CONVERSION</p>
+                            <p class="text-3xl font-bold text-green-700">+6.8%</p>
+                            <p class="text-xs text-gray-600 mt-1">Improved from 2.50% → 2.67%</p>
+                        </div>
+                        <div class="bg-red-50 border border-red-200 rounded-xl p-6">
+                            <p class="text-sm text-gray-600 mb-2">TRAFFIC MoM CHANGE</p>
+                            <p class="text-3xl font-bold text-red-700">-6%</p>
+                            <p class="text-xs text-gray-600 mt-1">Yet MQL still grew (EU & NA)</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                            <p class="font-semibold text-blue-900 mb-3">💡 Key Insights</p>
+                            <p class="text-sm text-gray-700 leading-relaxed mb-4">Although total traffic declined ~6% MoM and paid traffic decreased across most regions, session-to-account conversion improved from 2.50% → 2.67%, and both EU and NA increased MQL volume. August gains were driven more by improved traffic quality and funnel efficiency rather than traffic expansion or paid scaling.</p>
+                            <p class="text-sm text-gray-700 leading-relaxed"><strong>Quality > Quantity.</strong> Higher-intent traffic is converting better despite lower overall volume. Focus should remain on <strong>traffic quality optimisation and funnel efficiency</strong> before scaling acquisition spend.</p>
+                        </div>
+                    </div>
+            </section>
+
+            <!-- INSIGHT 2 -->
+            <section class="backdrop-blur-sm bg-white border border-gray-200 rounded-2xl p-8 hover:border-gray-300 transition-all shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-4xl">⏱️</span>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-2">Insight 2: Current Organic Performance from Existing Content</h2>
+                        <p class="text-gray-600">Existing content library continues to drive strong results</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <p class="text-xs text-gray-600 mb-4 font-semibold">AUGUST 2024</p>
+                        <p class="text-xs text-gray-600 mb-2">Sessions</p>
+                        <p class="text-3xl font-bold text-green-700 mb-1">128.7k</p>
+                        <p class="text-xs text-gray-600">of 159k total (80%)</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <p class="text-xs text-gray-600 mb-4 font-semibold">PAGES PUBLISHED</p>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="text-xs text-gray-600">CY2024 Average</p>
+                                <p class="text-2xl font-bold text-blue-700">29/mo</p>
+                            </div>
+                            <div className="border-t border-gray-200 pt-3">
+                                <p class="text-xs text-gray-600">August 2024</p>
+                                <p class="text-2xl font-bold text-red-600">1</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <p class="text-xs text-gray-600 mb-4 font-semibold">MQL GENERATION</p>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="text-xs text-gray-600">CY2024 Average</p>
+                                <p class="text-2xl font-bold text-blue-700">3,757</p>
+                            </div>
+                            <div className="border-t border-gray-200 pt-3">
+                                <p class="text-xs text-gray-600">August 2024</p>
+                                <p class="text-2xl font-bold text-green-700">4,259</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <p class="font-semibold text-blue-900 mb-3">💡 Key Insights</p>
+                        <p class="text-sm text-gray-700 leading-relaxed mb-4">Organic drives ~80% of traffic. Despite publishing only 1 page in August (vs. 29/month average across CY2024), MQL reached 4,259—above the 2024 monthly average of 3,757. Current performance is being driven by previously published content rather than recent expansion. The existing content library is still generating strong conversions.</p>
+                        <p class="text-sm text-gray-700 leading-relaxed"><strong>Short-term:</strong> Positive. Existing content continues to perform. <strong>Long-term:</strong> Risk. Sustained organic growth will require renewed content output to maintain momentum and expand ranking surface area.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- INSIGHT 3 -->
+            <section class="backdrop-blur-sm bg-white border border-gray-200 rounded-2xl p-8 hover:border-gray-300 transition-all shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-4xl">💰</span>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-1">Insight 3: MQL Growth Driven by Paid Scale, Not Organic</h2>
+                        <p class="text-gray-600 mb-2">YoY analysis reveals spending growth far outpaces traffic expansion</p>
+                        <p class="text-sm text-gray-700 font-semibold text-blue-700">MQL Growth Closely Linked to Paid Scale</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <h3 class="text-sm font-semibold text-gray-700 mb-4">YEAR-OVER-YEAR GROWTH</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center pb-3 border-b border-gray-200">
+                                <span class="text-sm text-gray-700">MQL Volume</span>
+                                <span class="font-bold text-green-700">+92%</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-gray-200">
+                                <span class="text-sm text-gray-700">Marketing Spend</span>
+                                <span class="font-bold text-red-700">+776%</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-gray-200">
+                                <span class="text-sm text-gray-700">Paid Traffic</span>
+                                <span class="font-bold text-green-700">+460%</span>
+                            </div>
+                            <div class="flex justify-between items-center pb-3 border-b border-gray-200">
+                                <span class="text-sm text-gray-700">Total Traffic</span>
+                                <span class="font-bold text-green-700">+2.6%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-gray-700">Organic Traffic</span>
+                                <span class="font-bold text-amber-700">-2%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="bg-red-50 border border-red-200 rounded-xl p-6">
+                            <p class="text-sm text-gray-600 mb-2">SPEND GROWTH RATE</p>
+                            <p class="text-3xl font-bold text-red-700">+776%</p>
+                            <p class="text-xs text-gray-600 mt-1">vs. MQL +92%</p>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded-xl p-6">
+                            <p class="text-sm text-gray-600 mb-2">PAID TRAFFIC GROWTH</p>
+                            <p class="text-3xl font-bold text-green-700">+460%</p>
+                            <p class="text-xs text-gray-600 mt-1">Main acquisition lever</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <p class="font-semibold text-blue-900 mb-3">💡 Key Insights</p>
+                        <p class="text-sm text-gray-700 leading-relaxed mb-4">MQL volume nearly doubled YoY (+92%), whilst total traffic remained flat (+2.6%) and organic traffic slightly declined (-2%). However, marketing spend increased by ~776% and paid traffic by 460%. MQL growth in 2024 has been driven primarily by paid scaling rather than organic expansion or structural traffic growth.</p>
+                    </div>
+
+                    <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <p class="font-semibold text-blue-900 mb-3">❓ For the Performance Team</p>
+                        <p class="text-sm text-gray-700 leading-relaxed">Whilst MQL nearly doubled (+92%), our marketing spend increased 8.5x (+776%). Has CAC actually improved, or are we paying significantly more per acquisition? This metric determines whether we continue scaling paid channels or need to rebalance investment towards organic growth.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- AEO TAB -->
+        <div id="aeo-content" class="space-y-8" style="display:none;">
+            <!-- INTENT FUNNEL OVERVIEW -->
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-3xl">🔗</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Intent Funnel Structure</h3>
+                        <p class="text-gray-600">How the three pages sit in the discovery journey</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <h4 class="font-bold text-blue-700 mb-3">📚 Article Page</h4>
+                        <p class="text-sm text-gray-700 mb-2"><strong>Educational Intent</strong></p>
+                        <p class="text-xs text-gray-600">User learning about lockout tagout procedures</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <h4 class="font-bold text-blue-700 mb-3">📋 Template Page</h4>
+                        <p class="text-sm text-gray-700 mb-2"><strong>Mid-Intent Utility</strong></p>
+                        <p class="text-xs text-gray-600">User looking for practical tools & resources</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-6 border border-gray-200">
+                        <h4 class="font-bold text-blue-700 mb-3">📄 Software Page</h4>
+                        <p class="text-sm text-gray-700 mb-2"><strong>Commercial Intent</strong></p>
+                        <p class="text-xs text-gray-600">User ready to adopt a solution</p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 rounded-xl p-6 border border-blue-200 mb-8">
+                    <p class="font-semibold text-blue-900 mb-3">💡 Key Insight</p>
+                    <p class="text-sm text-gray-700 mb-4">The three pages sit across the intent funnel, but they are not structurally connected for AI discovery journeys. Users and AI systems cannot naturally traverse from one stage to the next.</p>
+                </div>
+
+                <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                    <p class="font-semibold text-blue-900 mb-3">💡 Recommendations</p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• <strong>Internal linking aligned to query progression</strong> — Connect Article → Template → Software with contextual links that follow the user's intent journey</li>
+                        <li>• <strong>Answer-first summaries that naturally transition</strong> — Each page should conclude with a natural bridge to the next intent stage</li>
+                        <li>• <strong>Clear entity reinforcement</strong> — LOTO → safety compliance → digital compliance management. Reinforce semantic connections across pages</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-3xl">📄</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Page 1: LOTO Software Page</h3>
+                        <p class="text-gray-600 text-sm"><a href="https://sitemate.com/au/safety/lockout-tagout-software/" target="_blank" class="url-link">sitemate.com/au/safety/lockout-tagout-software/</a></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="font-semibold text-green-700 mb-4">✅ Well</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Clear commercial intent (software product)</li>
+                            <li>• Good hierarchy: key features, benefits, outcomes</li>
+                            <li>• Strong CTAs ("Try it for free", "Watch demo")</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-red-700 mb-4">❌ Gaps</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Limited direct answer blocks for AI queries</li>
+                            <li>• No FAQ-style sections with schema</li>
+                            <li>• Missing Product/SoftwareApplication schema</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                    <h4 class="font-semibold text-blue-900 mb-3">💡 Recommendations</h4>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Add short definition answer boxes at the top (e.g., "What is LOTO software?")</li>
+                        <li>• Include FAQ section with schema (e.g., "Will LOTO software save time?", "Does AI integrate?")</li>
+                        <li>• Structure features as bite-size answerable facts</li>
+                        <li>• Implement Product/SoftwareApplication schema markup</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PAGE 2: TEMPLATE -->
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-3xl">📋</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Page 2: LOTO Template Page</h3>
+                        <p class="text-gray-600 text-sm"><a href="https://sitemate.com/au/templates/safety/forms/lock-out-tag-out-template/" target="_blank" class="url-link">sitemate.com/au/templates/safety/forms/lock-out-tag-out-template/</a></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="font-semibold text-green-700 mb-4">✅ Well</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Strong actionable content (download, export)</li>
+                            <li>• Emphasis on simplicity and safety</li>
+                            <li>• Clear tool specificity (not theory)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-red-700 mb-4">❌ Gaps</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• No structured answer blocks</li>
+                            <li>• Missing "What is it used for?" breakdown</li>
+                            <li>• No HowTo or Document schema</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                    <h4 class="font-semibold text-blue-900 mb-3">💡 Recommendations</h4>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Add FAQ blocks with schema ("How do I use this?", "Is it free?", "Can I customise it?")</li>
+                        <li>• Include HowTo schema (procedural resource)</li>
+                        <li>• Lead with short top-of-page answers before deeper explanation</li>
+                        <li>• Break content into clear Q&A sections</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PAGE 3: ARTICLE -->
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <div class="flex items-start gap-4 mb-8">
+                    <span class="text-3xl">📚</span>
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Page 3: LOTO Article Page</h3>
+                        <p class="text-gray-600 text-sm"><a href="https://sitemate.com/au/resources/articles/safety/lock-out-tag-out-procedure-6-steps/" target="_blank" class="url-link">sitemate.com/au/resources/articles/safety/lock-out-tag-out-procedure-6-steps/</a></p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h4 class="font-semibold text-green-700 mb-4">✅ Well</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Long-form, step-by-step content</li>
+                            <li>• Logical numbered steps format</li>
+                            <li>• Good procedural clarity for humans</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-red-700 mb-4">❌ Gaps</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Long narrative buries key answers</li>
+                            <li>• No clear Q&A headings</li>
+                            <li>• Missing HowTo structured data</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                    <h4 class="font-semibold text-blue-900 mb-3">💡 Recommendations</h4>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Break into clear Q&A style with HowTo schema</li>
+                        <li>• Add FAQ schema for common questions</li>
+                        <li>• Include TL;DR summary answering "What is a lockout tagout procedure?"</li>
+                        <li>• Use conversational headings (e.g., "How to perform lockout in 6 steps?")</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SUMMARY FINDINGS -->
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-900 mb-8">📊 Summary</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                        <p class="font-semibold text-blue-900 mb-3">Structured Data Gap</p>
+                        <p class="text-sm text-gray-700">None of these pages show AEO-ready schema (FAQ, HowTo, Product). Implementing structured data increases the chance AI systems extract and quote your content.</p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                        <p class="font-semibold text-blue-900 mb-3">Answer-First Opportunity</p>
+                        <p class="text-sm text-gray-700">AI engines prioritise short, precise answers over traditional prose. Restructuring content with direct answers first significantly improves AI extractability.</p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                        <p class="font-semibold text-blue-900 mb-3">FAQ Schema Impact</p>
+                        <p class="text-sm text-gray-700">Adding FAQ sections with proper schema markup across all three pages is a quick win that dramatically improves AEO performance.</p>
+                    </div>
+
+                    <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+                        <p class="font-semibold text-blue-900 mb-3">Conversational Language</p>
+                        <p class="text-sm text-gray-700">Headers like "What does LOTO software do?" vs "LOTO Software Overview" help AI systems understand intent and extract answers more confidently.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRIORITY ACTIONS -->
+            <div class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+                <h3 class="text-2xl font-bold text-gray-900 mb-8">🎯 Priority Actions</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4 bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-700 text-white flex items-center justify-center font-bold">1</div>
+                        <div>
+                            <p class="font-semibold text-gray-900">Add FAQ Schema to All Pages</p>
+                            <p class="text-sm text-gray-700 mt-1">Use schema.org/FAQPage markup for common AI queries. Highest impact, fastest implementation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-700 text-white flex items-center justify-center font-bold">2</div>
+                        <div>
+                            <p class="font-semibold text-gray-900">Restructure with Answer-First Approach</p>
+                            <p class="text-sm text-gray-700 mt-1">Lead each section with direct answer before deeper explanation. Update headers to use conversational, question-based language.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-blue-50 rounded-xl p-6 border border-blue-200">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-700 text-white flex items-center justify-center font-bold">3</div>
+                        <div>
+                            <p class="font-semibold text-gray-900">Implement Product + HowTo Schema</p>
+                            <p class="text-sm text-gray-700 mt-1">Software page: Product schema. Template & Article: HowTo schema. Significantly improves AI extractability.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="border-t border-gray-200 mt-20 py-8 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center text-gray-600 text-sm">
+            <p>Marketing Analysis for Sitemate by <a href="https://www.linkedin.com/in/carolinagcosta/" target="_blank" class="url-link">Carolina Costa</a> 🚀</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab switching
+        function switchTab(tab) {
+            // Hide all content
+            document.getElementById('insights-content').style.display = 'none';
+            document.getElementById('aeo-content').style.display = 'none';
+            
+            // Reset button styles
+            document.getElementById('tab-insights').classList.remove('sitemate-border', 'text-blue-700');
+            document.getElementById('tab-insights').classList.add('border-transparent', 'text-gray-600');
+            document.getElementById('tab-aeo').classList.remove('sitemate-border', 'text-blue-700');
+            document.getElementById('tab-aeo').classList.add('border-transparent', 'text-gray-600');
+            
+            // Show selected content
+            if (tab === 'insights') {
+                document.getElementById('insights-content').style.display = 'block';
+                document.getElementById('tab-insights').classList.remove('border-transparent', 'text-gray-600');
+                document.getElementById('tab-insights').classList.add('sitemate-border', 'text-blue-700');
+            } else {
+                document.getElementById('aeo-content').style.display = 'block';
+                document.getElementById('tab-aeo').classList.remove('border-transparent', 'text-gray-600');
+                document.getElementById('tab-aeo').classList.add('sitemate-border', 'text-blue-700');
+            }
+        }
+
+        // Scroll progress bar
+        window.addEventListener('scroll', function() {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrolled = (scrollTop / docHeight) * 100;
+            document.getElementById('scroll-progress').style.width = scrolled + '%';
+        });
+    </script>
+</body>
+</html>
